@@ -112,7 +112,20 @@ Here, one container (or chest) is defined - the "common_chest".
 * "weight" - the weight of the container. Used with weighted randomness.
 ### container > randomGroups properties
 * "ref" - the alias/name of the group (set earlier in the *[groups](#groups)* block).
-* "itemsFactor" - 
-* "chanceFactor" - 
-* "num" - 
-* "order" - 
+* "itemsFactor" - [TODO]
+* "chanceFactor" - [TODO]
+* "num" - [TODO]
+* "order" - [TODO]
+### container > randomItems properties
+* "ref" - the alias of the item (set earlier in the *[items](#items)* block).
+* "chance" - [TODO]
+* "weight" - [TODO]
+* "num" - [TODO]
+* "order" - [TODO]
+* "enchants" - [TODO]
+
+# Chance and Weight
+[TODO]
+
+# Explanation of Example
+Using the above chestsheet a common_chest [TODO]
