@@ -17,9 +17,13 @@ Registers all the mod items that can be used in dungeon chests.
         "name": "minecraft:torch",
         "damage": 0
       }
+      "iron_chestplate": {
+        "name": "minecraft:iron_chestplate",
+        "damage": 0
+      }
     }
 
-In this example, "bread", "wool", and "torch" are the aliases for the items that will be used throughout in the file.
+In this example, "bread", "wool", "torch", and "iron_chestplate" are the aliases for the items that will be used throughout in the file.
 * "name" - the Minecraft name of the item or block.
 * "damage" - the meta data of the item or block.
 
@@ -60,12 +64,29 @@ Organizes *[items](#items)* into "loot" groups that *[containers](#containers)* 
               "max": 5.0
             },
             "order": 52.0
+          },
+          {
+            "ref": "iron_chestplate",
+            "chance": 18.0,
+            "weight": 18.0,
+            "num": {
+              "min": 1.0,
+              "max": 1.0
+            },
+            "order": 35.0,
+            "enchants": {
+              "num": {
+                "min": 1.0,
+                "max": 2.0
+              },
+              "enchanments": []
+            }
           }
         ]
       }
     }
 
-Here, the three items - bread, wool and torch - are grouped together in a "common_items" groups.
+Here, the four items - bread, wool, torch and iron_chestplate - are grouped together in a "common_items" groups.
 ### group properties
 * "name" - the name of the group.
 * "items" - a list of *[items](#items)* in the group.
@@ -75,6 +96,10 @@ Here, the three items - bread, wool and torch - are grouped together in a "commo
 * "weight" - the weight of the item. Used with weighted randomness. More explanation how chance and weight are used below. 
 * "num" - the range of the stack size for this item.
 * "order" - *note currenlty in use*
+* "enchants" - the enchantments an item may be given.
+### group > items > enchants
+* "num" - then range of the number of enchantments
+* "enchantments" - *not implemented*
 
 # **containers**
 Organizes *[items](#items)* into "loot" groups that *[containers](#containers)* will randomly select from.
