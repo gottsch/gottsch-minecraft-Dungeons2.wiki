@@ -1,5 +1,8 @@
-Welcome to the gottsch-minecraft-Dungeons2 wiki!
+![](https://puu.sh/qguup/357049a225.png)
 
+# About
+
+# Customization
 Stylesheets
 
 [Chestsheets](Chestsheets)
