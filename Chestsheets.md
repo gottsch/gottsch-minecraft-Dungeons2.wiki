@@ -1,6 +1,6 @@
 A ***chestsheet*** is made up of three main components: *[items](#items)*, *[groups](#groups)*, and *[containers](#containers)*
 
-## **items**
+# **items**
 Registers all the mod items that can be used in dungeon chests.
 
 ### Simple items block:
@@ -20,10 +20,10 @@ Registers all the mod items that can be used in dungeon chests.
     }
 
 In this example, "bread", "wool", and "torch" are the aliases for the items that will be used throughout in the file.
-* "name" - the id of the item or block.
+* "name" - the Minecraft name of the item or block.
 * "damage" - the meta data of the item or block.
 
-## **groups**
+# **groups**
 Organizes *[items](#items)* into "loot" groups that *[containers](#containers)* will randomly select from.
 
 ### Simple groups block:
@@ -66,8 +66,53 @@ Organizes *[items](#items)* into "loot" groups that *[containers](#containers)* 
     }
 
 Here, the three items - bread, wool and torch - are grouped together in a "common_items" groups.
+### group properties
+* "name" - the name of the group.
+* "items" - a list of *[items](#items)* in the group.
+### group > items properties
 * "ref" - the alias of the item (set earlier in the *[items](#items)* block).
 * "chance" - the percent chance (probability) of the item being selected. More explanation how chance and weight are used below. 
 * "weight" - the weight of the item. Used with weighted randomness. More explanation how chance and weight are used below. 
 * "num" - the range of the stack size for this item.
 * "order" - *note currenlty in use*
+
+# **containers**
+Organizes *[items](#items)* into "loot" groups that *[containers](#containers)* will randomly select from.
+
+### Simple groups block:
+    "containers": {
+      "common_chest": {
+        "name": "common_chest",
+        "category": "common",
+        "randomGroups": [
+          {
+            "ref": "common_items",
+            "itemsFactor": 1.0,
+            "chanceFactor": 1.0,
+            "num": {
+              "min": 3.0,
+              "max": 5.0
+            },
+            "order": 100.0
+          }
+        ],
+        "randomItems": [],
+        "chance": 0.0,
+        "weight": 50.0
+      }
+    }
+
+Here, one container (or chest) is defined - the "common_chest".
+### container properties
+* "name" - the name of the container.
+* "category" - the category of the container. Valid values are: *common*, *uncommon*, *rare*, *boss*, and *epic*.
+* "randomGroups" - a list of *[groups](#groups)* from which *[items](#items)* are selected from.
+* "randomItems" - a list of individually specified *[items](#items)* to select from.
+* "chance" - the percent chance (probability) of the container being selected.
+* "weight" - the weight of the container. Used with weighted randomness.
+### container > randomGroups properties
+* "ref" - the alias/name of the group (set earlier in the *[groups](#groups)* block).
+* "itemsFactor" - 
+* "chanceFactor" - 
+* "num" - 
+* "order" - 
