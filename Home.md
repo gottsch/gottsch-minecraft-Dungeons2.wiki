@@ -1,5 +1,7 @@
 Welcome to the gottsch-minecraft-Dungeons2 wiki!
 
 Stylesheets
-[Chestsheets](chestsheets)
+
+[Chestsheets](Chestsheets)
+
 Spawnsheets
