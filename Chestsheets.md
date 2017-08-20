@@ -183,7 +183,7 @@ Here, two containers (or chests) are defined - "common_chest" and "rare_chest".
 
 *Weight* - see this link for an explanation of [Weighted Random Distribution](https://www.electricmonk.nl/log/2009/12/23/weighted-random-distribution/). A quick explanation is to use a simple example form the above chestsheet. If there are two items added to the list, bread with weight 80.0 and bread with weight 25.0, the weights are totaled and a random number is selected in the range of 0 to weight total. In this case, the weight total is 105.0. A random number is selected. If the number selected is < 80, then bread is chosen, else wool is chosen. So the item will a larger weight has a greater possibility of being chosen.
 
-In summary, *weight* is used to determine which items are selected to **attempt** to be added to the chest and *chance* is then used to determine is the selected item **actually** makes it into the chest.
+In summary, *weight* is used to determine which items are selected to **attempt** to be added to the chest and *chance* is then used to determine if the selected items **actually** make it into the chest.
 
 # Explanation of Example
 Using the above chestsheet a common_chest [TODO]
