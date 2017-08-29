@@ -25,6 +25,7 @@ Registers all the mod items that can be used in dungeon chests.
 
 In this example, "bread", "wool", "torch", and "iron_chestplate" are the aliases for the items that will be used throughout in the file.
 * "name" - the Minecraft name of the item or block.
+* "type" - [optional] the type of the item. Used for special items that require extra data. Ex. potions - the item name minecraft:potion with a type of "luck". 
 * "damage" - the meta data of the item or block.
 
 # **groups**
@@ -38,7 +39,7 @@ Organizes *[items](#items)* into "loot" groups that *[containers](#containers)* 
           {
             "ref": "bread",
             "chance": 80.0,
-            "weight": 80.0,
+            "weight": 50.0,
             "num": {
               "min": 2.0,
               "max": 5.0
@@ -57,8 +58,8 @@ Organizes *[items](#items)* into "loot" groups that *[containers](#containers)* 
           },
           {
             "ref": "torch",
-            "chance": 50.0,
-            "weight": 50.0,
+            "chance": 90.0,
+            "weight": 25.0,
             "num": {
               "min": 1.0,
               "max": 5.0
