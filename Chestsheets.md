@@ -187,4 +187,4 @@ Here, two containers (or chests) are defined - "common_chest" and "rare_chest".
 In summary, *weight* is used to determine which items are selected to **attempt** to be added to the chest and *chance* is then used to determine if the selected items **actually** make it into the chest.
 
 # Explanation of Example
-Using the above chestsheet a common_chest [TODO]
+In this example there are two chests defined - common and rare. They both have a weight of 50, therefor they have the same probability of being selected to appear in a room that has a chest. If the rare chest is selected, it has two groups of items to fill itself with. It has a common_items groups with a possible of 2.0 (itemsFactor) * (3.0 <--> 5.0), or 6.0 to 10.0 common items and 1.0 * (1.0 <--> 1.0), or 1.0 rare items. Of the common items, bread has the highest weight of 50.0, which makes it the most likely to be selected. If it is selected, it has a chance of 80.0, or an 80% chance of being placed in the chest. This process repeats until all 7.0 to 11.0 possible items have been tried.
