@@ -96,8 +96,8 @@ Assigns *[styles](#styles)* to all the design elements or **frames** that make u
 				"style": "default-capital"
 			}
 		}
-	}
-}
+      }
+    }
 Here, the default layout contains all the design elements.
 * "default" - this is the key/name of the layout. "default" is a special layout required by Dungeons2!
 * "useAll" - 
