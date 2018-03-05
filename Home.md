@@ -7,7 +7,7 @@ You can customize the look and feel of Dungeons2 by either editing the sheets di
 
 Also see:
 
-**Stylesheets**
+**[Stylesheets](Stylesheets)**
 
 **[Chestsheets](Chestsheets)**
 
