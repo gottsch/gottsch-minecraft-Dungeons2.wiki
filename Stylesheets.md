@@ -98,10 +98,14 @@ Assigns *[styles](#styles)* to all the design elements or **frames** that make u
 		}
       }
     }
-Here, the default layout contains all the design elements.
-* "default" - this is the key/name of the layout. "default" is a special layout required by Dungeons2!
+Here, "default" is the name of the layout. "default" is a special layout required by Dungeons2! and contains all possible frames.
+* "ref" -
+* "category" -
 * "useAll" - 
 * "frames" - 
+
+Each **frame**
+* "PLINTH", "CROWN", etc. - these are the keys/names of the frames.
 
 # **styles**
 [TODO]
